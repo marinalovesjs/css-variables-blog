@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS-переменные: Полный разбор</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>CSS-переменные</h1>
+    <p class="subtitle">Современный подход к гибким интерфейсам</p>
+  </header>
+
+  <main class="content">
+
+    <section class="block">
+      <h2>Что такое CSS-переменные?</h2>
+      <p>CSS Custom Properties позволяют создавать гибкие интерфейсы, которые можно быстро обновлять и масштабировать.</p>
+      <pre><code>:root {
+  --primary: #4c7cf0;
+  --radius: 12px;
+}
+button {
+  background: var(--primary);
+  border-radius: var(--radius);
+}</code></pre>
+    </section>
+
+    <section class="block">
+      <h2>Динамические темы</h2>
+      <p>CSS-переменные работают в реальном времени, что делает возможным создание светлой и тёмной темы.</p>
+
+      <pre><code>body.dark {
+  --bg: #111;
+  --text: #fff;
+}</code></pre>
+    </section>
+
+    <section class="block">
+      <h2>Адаптивность через переменные</h2>
+      <p>Переменные легко использовать внутри медиазапросов, создавая адаптивный дизайн.</p>
+
+      <pre><code>@media (min-width: 768px) {
+  :root {
+    --padding: 32px;
+  }
+}</code></pre>
+    </section>
+
+    <footer class="footer">
+      <p>Полный текст блога находится в файле <strong>blog.md</strong></p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
